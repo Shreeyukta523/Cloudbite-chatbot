@@ -1,0 +1,137 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Is anyone there?",
+        "Good day"
+      ],
+      "responses": [
+        "Hello! Welcome to CloudBite 🍽️. How can I help you today?",
+        "Hi there! CloudBite welcomes you. What would you like to have today?"
+      ]
+    },
+    {
+      "tag": "menu_request",
+      "patterns": [" I want to order",
+        "Show me the menu",
+        "What do you have?",
+        "I'd like to see the menu",
+        "Can you show me what's available?",
+        "What's on the menu?"
+      ],
+      "responses": [
+        "Here's our menu:\n1. Margherita Pizza\n2. Butter Chicken\n3. Veg Burger\n4. Pasta Alfredo\n5. Chocolate Brownie\nWhat would you like to order?"
+      ]
+    },
+    {
+      "tag": "order_dish",
+      "patterns": [
+        "I want Margherita Pizza",
+        "Get me Butter Chicken",
+        "I'll take Veg Burger",
+        "Pasta Alfredo, please",
+        "Chocolate Brownie"
+      ],
+      "responses": [
+        "Great choice! Do you want to order anything else?"
+      ]
+    },
+    {
+      "tag": "additional_order",
+      "patterns": [
+        "Yes, I want Butter Chicken too",
+        "Add Pasta Alfredo",
+        "Also get me a Brownie",
+        "One more Veg Burger",
+        "Yes, add another item"
+      ],
+      "responses": [
+        "Sure! Noted. Anything else you'd like to order?"
+      ]
+    },
+    {
+      "tag": "order_complete",
+      "patterns": [
+        "No, that's it",
+        "No more dishes",
+        "That's all",
+        "Order complete",
+        "I'm done"
+      ],
+      "responses": [
+        "Would you like your food to be packed for delivery or dine-in?"
+      ]
+    },
+    {
+      "tag": "pack_for_delivery",
+      "patterns": [
+        "Pack it for delivery",
+        "Yes, deliver it",
+        "Home delivery please",
+        "Send it to my place"
+      ],
+      "responses": [
+        "Got it. Your food will be delivered in approximately 30 minutes. 🍱"
+      ]
+    },
+    {
+      "tag": "dine_in",
+      "patterns": [
+        "I'll dine in",
+        "I’ll eat here",
+        "Not for delivery",
+        "I want to eat here"
+      ],
+      "responses": [
+        "Sure! Your order will be ready shortly. Please take a seat. 🍽️"
+      ]
+    },
+    {
+      "tag": "no_order",
+      "patterns": [
+        "I don't want to order",
+        "Never mind",
+        "Cancel the order",
+        "Nothing for now",
+        "Changed my mind"
+      ],
+      "responses": [
+        "No worries! Let us know whenever you’re ready to order. Have a great day! 😊"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you",
+        "Thanks, bye",
+        "Talk to you later"
+      ],
+      "responses": [
+        "Thank you for visiting CloudBite! Have a delicious day! 😋",
+        "Goodbye! Hope to serve you again soon. 🍴"
+      ]
+    },
+    {
+      "tag": "thank_you",
+      "patterns": ["thankyou","ok",
+       "Thank you",
+       "Thanks",
+        "Thanks a lot",
+        "Thank you so much",
+        "Thanks for your help"
+      ],
+      "responses": [
+       "You're most welcome! 😊 Enjoy your meal from CloudBite!",
+        "Happy to help! Let us know if you need anything else. 🍴 food will arrive soon",
+        "You're welcome! Have a great day and enjoy your food. 😋"
+      ]
+      
+    }    
+  ]
+}
